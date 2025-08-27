@@ -1,0 +1,240 @@
+/* if the viewport is equal to 340 or less than that */
+@media only screen and (max-width: 362px) {
+  .header-area .main-menu .navbar,
+  .header-area .main-menu .navbar .navbar-brand,
+  .site-main
+    .subscribe-us-area
+    .subscribe
+    .subscribe-title
+    .site-main
+    .subscribe-us-area
+    .subscribe
+    .subscribe-title
+    p,
+  h4 .site-main .subscribe-us-area,
+  .site-main .subscribe-us-area .subscribe {
+    padding: 2%;
+    margin: 0%;
+  }
+
+  .site-main .site-banner .site-title h1 {
+    font-size: 41px;
+  }
+
+  .site-main .subscribe-us-area .subscribe form .input-textbox input {
+    width: 15rem;
+  }
+  .site-main .subscribe-us-area .subscribe .subscribe-title h4 {
+    font-size: 20px;
+  }
+  .site-main .subscribe-us-area .subscribe .subscribe-title {
+    font-size: 0.9rem;
+  }
+
+  .site-main .subscribe-us-area {
+    justify-content: center;
+    display: flex;
+  }
+  .site-main .services-area .services {
+    width: 13rem;
+  }
+
+  .site-main .brand-area .bg-panel {
+    position: absolute;
+    left: 20px;
+    top: 10%;
+    background: #e31e1e0a;
+    width: 17rem;
+    height: 22rem;
+  }
+
+  .site-main .brand-area .experience-area .years-area {
+    background-size: 140px 124px;
+  }
+
+  .site-main .brand-area .experience-area .years-area .years {
+    font: 70px;
+  }
+  .site-main .brand-area .experience-area .years-area h2 > span {
+    font: normal 600 18px / 22px var(--roboto);
+  }
+
+  .site-main .brand-area .experience-area .call-area .call-now a {
+    font-size: calc(1.175rem + 0.1vw);
+  }
+
+  .site-main .brand-area .experience-area .call-area .call-now span {
+    font-size: 14px;
+  }
+
+  .site-main .project-area .grid .our-project a img {
+    width: 280px;
+  }
+  .site-main .subscribe-us-area .row {
+    justify-content: center;
+  }
+  .site-main .subscribe-us-area .subscribe-btn {
+    width: auto;
+    flex: 0 0 auto;
+  }
+}
+/* if the viewport is equal to 792px or less than that */
+
+@media only screen and (max-width: 792px) {
+  .site-main .about-area .about-title h2 > span {
+    font-size: 31px;
+    letter-spacing: 10px;
+  }
+
+  .site-main .brand-area .experience-area .years-area {
+    padding-left: 1%;
+    width: 49%;
+  }
+
+  .site-main .brand-area .experience-area .years-area .years {
+    font: normal bold 70px / 40px var(--roboto);
+  }
+  .site-main .brand-area .experience-area .bg-panel {
+    margin-left: 30%;
+    width: 80%;
+  }
+
+  .site-main .brand-area .experience-area .call-area {
+    padding-left: 3%;
+  }
+
+  .site-main .project-area .button-group button {
+    font: normal 500 18px/40px var(--roboto);
+  }
+
+  .site-main .about-area .about-title p {
+    padding: 0%;
+  }
+
+  .site-main .subscribe-us-area .subscribe form .input-textbox input {
+    width: 15rem;
+    margin: 5%;
+  }
+}
+/* if the viewport has a width ranging from a maximum width of 363px to  a minimum width of 400px */
+@media only screen and (min-width:363px) and ( max-width: 400px) {
+  .header-area .main-menu .navbar .container-fluid {
+    --bs-gutter-x: 0;
+  }
+    .site-main .services-area .services-list .row .col-lg-3 {
+      box-sizing: content-box !important;
+    }
+    .site-main .services-area .services-list .services{
+      justify-self: center;
+    }
+  
+  .site-main .brand-area .bg-panel {
+    position: absolute;
+    left: 40px;
+    top: 10%;
+    background: #e31e1e0a;
+    width: 20rem;
+    aspect-ratio: 1 / 1;
+    z-index: -1;
+  }
+  .site-main .project-area .grid .our-project a img {
+    width: 290px;
+  }
+  .site-main .project-area .our-project,   .site-main .project-area .title {
+    justify-self: center;
+  }
+      .site-main .subscribe-us-area .subscribe-btn {
+        width: auto;
+        flex: 0 0 auto;
+    }
+        .site-main .subscribe-us-area .subscribe form .input-textbox input {
+        width: 17rem;
+        margin: 5%;
+    }
+}
+
+/* if the viewport has a width ranging from a maximum width of 476px to  a minimum width of 401px */
+@media only screen and (min-width:401px) and ( max-width: 476px) {
+  .header-area .main-menu .navbar .container-fluid {
+    --bs-gutter-x: 0;
+  }
+    .site-main .services-area .services-list .row .col-lg-3 {
+      box-sizing: content-box !important;
+    }
+    .site-main .services-area .services-list .services{
+      justify-self: center;
+    }
+    .site-main .subscribe-us-area .w-50 .d-flex{
+      justify-content: center;
+    }
+
+  
+  .site-main .brand-area .bg-panel {
+    position: absolute;
+    left: 40px;
+    top: 10%;
+    background: #e31e1e0a;
+    width: 20rem;
+    aspect-ratio: 1 / 1;
+    z-index: -1;
+  }
+  .site-main .project-area .grid .our-project a img {
+    width: 290px;
+  }
+  .site-main .project-area .our-project,   .site-main .project-area .title {
+    justify-self: center;
+  }
+      .site-main .subscribe-us-area .subscribe-btn {
+        width: auto;
+        flex: 0 0 auto;
+    }
+
+        .site-main .subscribe-us-area .subscribe form .input-textbox input {
+        width: 20rem;
+        margin: 5%;
+    }
+     .site-main .subscribe-us-area .subscribe{
+      background: url(../img/subscribe-bg.png) no-repeat center center ;
+      background-size: cover;
+      padding-bottom: 3rem;
+     }
+}
+/* if the viewport has a width ranging from a maximum width of 476px to  a minimum width of 476px */
+@media only screen and (min-width:476px) and ( max-width: 768px) {
+  .site-main .brand-area .experience-area .call-area {
+        padding-left: 10rem;
+    }
+    .site-main .brand-area .experience-area .years-area{
+      padding-left: 8rem;
+      
+    }
+    .btn-submit{
+      justify-self: center;
+    }
+    .form-control{
+      width: 25rem;
+    }
+    .container{
+      max-width: 95% !important;
+    }
+    .site-main .subscribe-us-area .w-50 .d-flex {
+        justify-content: center;
+    }
+}
+
+/* if the viewport is equal to 1910px or less than that */
+@media only screen and (max-width: 1910px) {
+  .header-area .main-menu .navbar {
+    padding: 1rem;
+  }
+
+  .container {
+    max-width: 90%;
+  }
+
+  .site-main .brand-area,
+  .site-main .services-area .services-title,
+  .site-main .about-area {
+    padding: 3% 4%;
+  }
+}
